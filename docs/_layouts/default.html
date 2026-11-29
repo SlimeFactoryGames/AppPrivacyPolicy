@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'ja' | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · SlimeFactory Games</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      max-width: 52rem;
+      padding: 2rem clamp(1rem, 4vw, 3rem) 4rem;
+      color: #232c2a;
+      background: #fff;
+      font: 1.0625rem/1.75 "Source Sans 3", "Hiragino Sans", "Meiryo", system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    h1, h2 { line-height: 1.35; }
+    h1 { font-size: clamp(1.65rem, 5vw, 2.3rem); }
+    h2 { margin-top: 2.2rem; font-size: 1.35rem; }
+    a { color: #075b54; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    table { border-collapse: collapse; margin: 1rem 0; }
+    th, td { border: 1px solid #a4aeac; padding: .45rem .7rem; text-align: start; vertical-align: top; }
+    blockquote { margin-inline: 0; padding-inline-start: 1rem; border-inline-start: .2rem solid #a4aeac; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e4eae8; background: #18201f; }
+      a { color: #86d9cc; }
+    }
+  </style>
+</head>
+<body>
+  {% if page.app_id %}
+  <nav><a href="{{ '/' | relative_url }}">{% if page.lang == 'en' %}All apps{% else %}作品一覧{% endif %}</a></nav>
+  {% endif %}
+  <main>{{ content }}</main>
+</body>
+</html>
