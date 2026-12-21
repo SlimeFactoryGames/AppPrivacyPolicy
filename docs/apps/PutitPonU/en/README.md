@@ -16,15 +16,17 @@ permalink: /apps/PutitPonU/en/
 
 This policy applies to the iOS version of PutitPon, provided by SlimeFactory Games. To improve app stability, Unity may collect device and app identifiers, usage information, performance data, and crash logs.
 
+Before sharing user data with any third party, including ad networks and SDK providers, SlimeFactory Games reviews that party’s terms and privacy policy. We share data only after confirming that the third party provides at least the level of protection required by this policy and Apple’s App Review Guidelines.
+
 ## About Game Center
 
 This application uses Apple Game Center. When you are signed in, it sends your scores and achievement progress to Game Center for leaderboards and achievements. [Game Center & Privacy](https://www.apple.com/legal/privacy/data/en/game-center/)
 
 ## About advertising
 
-This application uses Unity Ads through Unity LevelPlay or AppLovin MAX to deliver advertisements. Advertising SDKs may automatically collect advertising identifiers, device and app information, IP addresses and the approximate locations they indicate, ad views and interactions, and diagnostic information. The providers use this information to deliver and measure ads, improve performance, prevent fraud, and personalize ads where permitted. They may share this information with advertising and measurement partners.
+This app displays ads through Unity Ads and may use Unity LevelPlay to manage ad delivery. Advertising SDKs may automatically collect advertising identifiers, device and app information, IP addresses and the approximate locations they indicate, ad views and interactions, and diagnostic information. The providers use this information to deliver and measure ads, improve performance, prevent fraud, and personalize ads where permitted. They may share this information with advertising and measurement partners.
 
-For details about other data collected, retention and deletion, and advertising choices, see [Unity’s privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) and [Unity Ads data disclosure for iOS](https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey). For more information about AppLovin’s collection and use of your information visit [https://legal.applovin.com/privacy/](https://legal.applovin.com/privacy/).
+For details about how Unity collects, retains, and deletes data and how to manage your ad preferences, see [Unity’s privacy policy](https://unity.com/legal/game-player-and-app-user-privacy-policy) and [Unity Ads data disclosure for iOS](https://docs.unity.com/en-us/ads-ios/4.22.0/privacy/developer-consent/disclosures/apple-privacy-survey).
 
 On iOS, you can manage tracking permission through Apple’s App Tracking Transparency in your device settings. [Apple tracking settings](https://support.apple.com/en-us/102420)
 
