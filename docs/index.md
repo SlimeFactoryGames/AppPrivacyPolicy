@@ -25,7 +25,6 @@ lang: ja
 | 作品 / App | 日本語 | English |
 | --- | --- | --- |
 | BAKUDAMA | [日本語版](https://github.com/SlimeFactoryGames/AppPrivacyPolicy_ja) | [English policy](https://github.com/SlimeFactoryGames/AppPrivacyPolicy_en) |
-| ぷちぽん -PutitPon Unity ver- | [日本語版](https://github.com/SlimeFactoryGames/AppPrivacyPolicy_ja) | [English policy](https://github.com/SlimeFactoryGames/AppPrivacyPolicy_en) |
 
 ## 既存のAndroid向けポリシー / Earlier Android policy
 
