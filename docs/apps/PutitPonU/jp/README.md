@@ -5,12 +5,12 @@ app_id: PutitPonU
 app_title: "ぷちぽん / PutitPon"
 title: "ぷちぽん プライバシーポリシー"
 published: true
-permalink: /apps/PutitPonU/
+permalink: /apps/PutitPonU/jp/
 ---
 
 # ぷちぽん プライバシーポリシー
 
-[English](./en/) · [サポート](./support/)
+[English](../en/)
 
 **適用開始日** 2026年12月21日
 

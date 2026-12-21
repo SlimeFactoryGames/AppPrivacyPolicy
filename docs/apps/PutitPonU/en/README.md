@@ -10,7 +10,7 @@ permalink: /apps/PutitPonU/en/
 
 # PutitPon Privacy Policy
 
-[日本語](../) · [Support](./support/)
+[日本語](../jp/)
 
 **Effective date** 2026-12-21
 
