@@ -30,9 +30,6 @@
   </style>
 </head>
 <body>
-  {% if page.app_id %}
-  <nav><a href="{{ '/' | relative_url }}">{% if page.lang == 'en' %}All apps{% else %}作品一覧{% endif %}</a></nav>
-  {% endif %}
   <main>{{ content }}</main>
 </body>
 </html>
